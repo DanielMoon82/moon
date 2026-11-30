@@ -1,97 +1,97 @@
 {
- "updated_at": "2026-11-30T04:40:12.000337+00:00",
+ "updated_at": "2026-11-30T17:30:57.597352+00:00",
  "portals": {
   "nate": {
    "name": "네이트",
    "keywords": [
     {
-     "t": "이용철 장관 취임사",
-     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%EC%9A%A9%EC%B2%A0%20%EB%B2%95%EB%AC%B4%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+     "t": "조작기소 특검 이임성 임명",
+     "u": "https://search.nate.com/search/all.html?q=%EC%A1%B0%EC%9E%91%EA%B8%B0%EC%86%8C%20%EC%9D%B4%EC%9E%84%EC%84%B1%20%EC%9E%84%EB%AA%85"
     },
     {
-     "t": "100일 거짓말 부모의 흐뭇한 모습",
+     "t": "탄핵 등 시도 반대",
+     "u": "https://search.nate.com/search/all.html?q=%EB%B6%80%EB%8B%B9%ED%95%9C%20%EC%8B%9C%EB%8F%84%20%EB%B0%98%EB%8C%80"
+    },
+    {
+     "t": "남경주 제자 성폭행 징역 1년 6개월",
+     "u": "https://search.nate.com/search/all.html?q=%EC%A0%9C%EC%9E%90%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EC%A7%95%EC%97%AD"
+    },
+    {
+     "t": "한성숙 총리 발언",
+     "u": "https://search.nate.com/search/all.html?q=%ED%95%9C%EC%84%B1%EC%88%99%20%EC%B4%9D%EB%A6%AC"
+    },
+    {
+     "t": "인터넷우체국 해킹 73만명 개인정보 유출",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%EB%A6%84%20%EC%A3%BC%EC%86%8C"
+    },
+    {
+     "t": "강이슬 900개 대기록",
+     "u": "https://search.nate.com/search/all.html?q=%EA%B0%95%EC%9D%B4%EC%8A%AC%20%EC%B5%9C%EC%97%B0%EC%86%8C%20900%EA%B0%9C"
+    },
+    {
+     "t": "2026 글로벌 K-브랜드 수상",
+     "u": "https://search.nate.com/search/all.html?q=%EB%B6%80%EB%AC%B8%202026%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+    },
+    {
+     "t": "세무사 구속영장 청구",
+     "u": "https://search.nate.com/search/all.html?q=%EC%84%B8%EB%AC%B4%EC%82%AC%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5%20%EC%B2%AD%EA%B5%AC"
+    },
+    {
+     "t": "김병준 별세",
+     "u": "https://search.nate.com/search/all.html?q=%EA%B9%80%EB%B3%91%EC%A4%80%20%EB%B3%84%EC%84%B8"
+    },
+    {
+     "t": "100일의 거짓말 배움과 미담의 작품",
      "u": "https://search.nate.com/search/all.html?q=100%EC%9D%BC%EC%9D%98%20%EA%B1%B0%EC%A7%93%EB%A7%90"
-    },
-    {
-     "t": "코스피 매수 발동",
-     "u": "https://search.nate.com/search/all.html?q=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%A4%EC%88%98%20%EB%B0%9C%EB%8F%99"
-    },
-    {
-     "t": "수지X이진욱, 실조찬 영화 출연",
-     "u": "https://search.nate.com/search/all.html?q=%EC%88%98%EC%A7%80%20%EC%8B%A4%EC%A1%B0%EC%B0%AC"
-    },
-    {
-     "t": "세종 중학교 흉기 난동범 전직 공무원",
-     "u": "https://search.nate.com/search/all.html?q=%EC%84%B8%EC%A2%85%20%EC%A4%91%ED%95%99%EA%B5%90%20%ED%9D%89%EA%B8%B0"
-    },
-    {
-     "t": "김현아 일구상 특별공로상",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B9%80%ED%98%84%EC%95%84%20%EC%9D%BC%EA%B5%AC%EC%83%81%20%ED%8A%B9%EB%B3%84%EA%B3%B5%EB%A1%9C%EC%83%81"
-    },
-    {
-     "t": "증안펀드 오늘부터 납입",
-     "u": "https://search.nate.com/search/all.html?q=%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EC%98%A4%EB%8A%98%EB%B6%80%ED%84%B0%20%EB%82%A9%EC%9E%85"
-    },
-    {
-     "t": "김정은, 중국 방문",
-     "u": "https://search.nate.com/search/all.html?q=%EB%B6%81%EC%A4%91%20%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%B0%A9%EC%A4%91"
-    },
-    {
-     "t": "2027 연하우표카드 발행",
-     "u": "https://search.nate.com/search/all.html?q=%EC%97%B0%ED%95%98%EC%9A%B0%ED%91%9C%20%EC%97%B0%ED%95%98%EC%B9%B4%EB%93%9C%20%EB%B0%9C%ED%96%89"
-    },
-    {
-     "t": "부산 낙동김 수확",
-     "u": "https://search.nate.com/search/all.html?q=%EB%B6%80%EC%82%B0%20%EB%82%99%EB%8F%99%EA%B9%80%20%EC%88%98%ED%99%95"
     }
    ],
-   "updated_at": "2026-11-30T04:40:12.000337+00:00"
+   "updated_at": "2026-11-30T17:30:57.597352+00:00"
   },
   "naver_news": {
    "name": "네이버 뉴스",
    "keywords": [
     {
-     "t": "[속보]“선생님이 칼에 찔렸어요”···세종 중학교 외부인 흉기난동, 보건교사 1명 심정지",
-     "u": "https://n.news.naver.com/article/032/0003485883?ntype=RANKING"
+     "t": "'리트 만점' 이진우 고대 입학 당시 수능시험지 폐기",
+     "u": "https://n.news.naver.com/article/654/0000214193?ntype=RANKING"
     },
     {
-     "t": "한국에 와서 펑펑 울었던 ‘금수저’ 소년…긴 기다림 끝에 일본 바둑의 희망으로 우뚝",
-     "u": "https://n.news.naver.com/article/032/0003485695?ntype=RANKING"
+     "t": "[속보] 우체국 개인정보 73만여건 유출…이름·주소·전화번호 포함",
+     "u": "https://n.news.naver.com/article/654/0000214270?ntype=RANKING"
     },
     {
-     "t": "해병대 55년만에 ‘4성 장군’ 탄생…육군참모총장엔 ‘비육사’ 출신 내정",
-     "u": "https://n.news.naver.com/article/032/0003485866?ntype=RANKING"
+     "t": "세종 중학교 흉기 난동 피의자는 30대 전직 교육청 공무원",
+     "u": "https://n.news.naver.com/article/654/0000214188?ntype=RANKING"
     },
     {
-     "t": "[속보]세종시 중학교서 흉기 난동…1명 심정지",
-     "u": "https://n.news.naver.com/article/032/0003485854?ntype=RANKING"
+     "t": "한덕수 징역 3년 실형…법원 \"'헌법재판관 미임명' 내란 단죄 늦어져\"",
+     "u": "https://n.news.naver.com/article/654/0000214222?ntype=RANKING"
     },
     {
-     "t": "[단독]법관대표회의서 “법관 탄핵 반대 입장 내야” 안건 제안···채택 여부 주목",
-     "u": "https://n.news.naver.com/article/032/0003485856?ntype=RANKING"
+     "t": "이 대통령 지지율 36.3%…민주당 31.8%로 4년 10개월 만에 최저",
+     "u": "https://n.news.naver.com/article/654/0000214154?ntype=RANKING"
     },
     {
-     "t": "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
-     "u": "https://n.news.naver.com/article/648/0000053100?ntype=RANKING"
+     "t": "민족대표 33인 중 가장 추악하게 타락한 친일 변절자 박희도 [유석재의 악인전]",
+     "u": "https://n.news.naver.com/article/023/0004012572?ntype=RANKING"
     },
     {
-     "t": "퇴직연금 '중기 차별' 지적에도…은행, '300억 이상'만 수수료 인하",
-     "u": "https://n.news.naver.com/article/648/0000053103?ntype=RANKING"
+     "t": "최민희 “징계 당일 정청래와 술 한잔… 김민석, 더 큰 징계 받아야”",
+     "u": "https://n.news.naver.com/article/023/0004012594?ntype=RANKING"
     },
     {
-     "t": "'30분 투약 주사 1~2분으로'…알테오젠 수익화 바람 탔다",
-     "u": "https://n.news.naver.com/article/648/0000053086?ntype=RANKING"
+     "t": "동대구역 미화원이 주운 돈뭉치, 80대 엄마가 모은 ‘딸 치료비’였다",
+     "u": "https://n.news.naver.com/article/023/0004012590?ntype=RANKING"
     },
     {
-     "t": "삼성증권 \"2030년까지 주주환원율 50% 달성\"",
-     "u": "https://n.news.naver.com/article/648/0000053104?ntype=RANKING"
+     "t": "병원장 아내 유품 손 댄 간호조무사... 에르메스 가방·다이아 반지 훔쳤다",
+     "u": "https://n.news.naver.com/article/023/0004012561?ntype=RANKING"
     },
     {
-     "t": "코스닥 바이오 '총체적 난국'…무너지는 산업 생태계",
-     "u": "https://n.news.naver.com/article/648/0000053089?ntype=RANKING"
+     "t": "李, 본인 사건 수사할 특검에 경기 고문변호사였던 이임성 임명",
+     "u": "https://n.news.naver.com/article/023/0004012581?ntype=RANKING"
     }
    ],
-   "updated_at": "2026-11-30T04:40:12.000337+00:00"
+   "updated_at": "2026-11-30T17:30:57.597352+00:00"
   },
   "zum": {
    "name": "줌",
@@ -115,93 +115,93 @@
    "name": "디시인사이드",
    "keywords": [
     {
-     "t": "와들와들 세종 중학교 사고를 본 어떤 커뮤유저의 댓글",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482596&_dcbest=1&page=1"
+     "t": "빨간 선거운동복이 프라하 한복판에서 시선강탈.JTBC",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482710&_dcbest=1&page=1"
     },
     {
-     "t": "여성향 갤에 똥리뷰던지고 가는 남자 싫은데",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482595&_dcbest=1&page=1"
+     "t": "정보) 특이점 시대에 토지에 희소성이 없는이유",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482707&_dcbest=1&page=1"
     },
     {
-     "t": "미래 남편을 위한 여캠의 갈치조림 요리하기",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482594&_dcbest=1&page=1"
+     "t": "내가 본 어딘지 모를 곳들 - 이동 중 사진 (25장)",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482705&_dcbest=1&page=1"
     },
     {
-     "t": "자기 기분만 중요한사람 절대 가까이 하지마라",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482593&_dcbest=1&page=1"
+     "t": "\"일본인 해외 좀 나가라\" 관광 불균형 경고 나온 일본 근황.채널A",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482704&_dcbest=1&page=1"
     },
     {
-     "t": "스시녀의 한국취업..&quot;인맥이 중요한거 같아여&quot;",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482591&_dcbest=1&page=1"
+     "t": "싱글벙글 AI선정 게임 역사상 최고의 게임 TOP10",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482702&_dcbest=1&page=1"
     },
     {
-     "t": "주말에 지인들이랑 술파티 ㄹㅇ 너무 행복했는데",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482589&_dcbest=1&page=1"
+     "t": "[단독] 정읍시에 여권 빼앗겼던 외국인 노동자, 인신매매 피해 판정",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482700&_dcbest=1&page=1"
     },
     {
-     "t": "와들와들 이슬람식 강간죄 판결.jpg",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482588&_dcbest=1&page=1"
+     "t": "스압) 11월 말 눈 오는 삿포로, 오타루 여행사진",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482699&_dcbest=1&page=1"
     },
     {
-     "t": "일본 경제는 왜 이렇게 망했을까?",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482585&_dcbest=1&page=1"
+     "t": "\"이대남,롤대남이자 이제는 삼대남\" 에코붐 세대",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482697&_dcbest=1&page=1"
     },
     {
-     "t": "NHK에서 보도한 &quot;크리스마스를 절약하며 즐기는 방법&quot; 이라는 뉴스를 보고 분노한 일본인들.",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482582&_dcbest=1&page=1"
+     "t": "면접 후기에 인신공격이 있어 면접 불참한다는 잡플인",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482695&_dcbest=1&page=1"
     },
     {
-     "t": "이주완 박사 하닉 1000주를 20만에 팔았으니 얼마나 열받겠노",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482581&_dcbest=1&page=1"
+     "t": "교촌 신상 소이파닭편육 흑백리뷰 후기.jpg",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482694&_dcbest=1&page=1"
     }
    ],
-   "updated_at": "2026-11-30T04:40:12.000337+00:00"
+   "updated_at": "2026-11-30T17:30:57.597352+00:00"
   },
   "google": {
    "name": "구글",
    "keywords": [
     {
-     "t": "체포",
-     "u": "https://www.google.com/search?q=%EC%B2%B4%ED%8F%AC"
+     "t": "일본",
+     "u": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8"
     },
     {
-     "t": "파산",
-     "u": "https://www.google.com/search?q=%ED%8C%8C%EC%82%B0"
+     "t": "카드고릴라",
+     "u": "https://www.google.com/search?q=%EC%B9%B4%EB%93%9C%EA%B3%A0%EB%A6%B4%EB%9D%BC"
     },
     {
-     "t": "농구",
-     "u": "https://www.google.com/search?q=%EB%86%8D%EA%B5%AC"
+     "t": "김병준",
+     "u": "https://www.google.com/search?q=%EA%B9%80%EB%B3%91%EC%A4%80"
     },
     {
-     "t": "손태영",
-     "u": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%98%81"
+     "t": "그랜드 테프트 오토",
+     "u": "https://www.google.com/search?q=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%85%8C%ED%94%84%ED%8A%B8%20%EC%98%A4%ED%86%A0"
     },
     {
-     "t": "세종중학교",
-     "u": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EC%A4%91%ED%95%99%EA%B5%90"
+     "t": "함덕주",
+     "u": "https://www.google.com/search?q=%ED%95%A8%EB%8D%95%EC%A3%BC"
     },
     {
-     "t": "윤이나",
-     "u": "https://www.google.com/search?q=%EC%9C%A4%EC%9D%B4%EB%82%98"
+     "t": "유지애",
+     "u": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%80%EC%95%A0"
     },
     {
-     "t": "키움증권",
-     "u": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C"
+     "t": "김성원",
+     "u": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%9B%90"
     },
     {
-     "t": "리조트",
-     "u": "https://www.google.com/search?q=%EB%A6%AC%EC%A1%B0%ED%8A%B8"
+     "t": "에코프로 비엠",
+     "u": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%20%EB%B9%84%EC%97%A0"
     },
     {
-     "t": "김영익",
-     "u": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%9D%B5"
+     "t": "조진웅",
+     "u": "https://www.google.com/search?q=%EC%A1%B0%EC%A7%84%EC%9B%85"
     },
     {
-     "t": "주일석",
-     "u": "https://www.google.com/search?q=%EC%A3%BC%EC%9D%BC%EC%84%9D"
+     "t": "김지찬",
+     "u": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%B0%AC"
     }
    ],
-   "updated_at": "2026-11-30T04:40:12.000337+00:00"
+   "updated_at": "2026-11-30T17:30:57.597352+00:00"
   }
  }
 }
