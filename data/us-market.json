@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-03",
-  "updated_at": "2026-12-03T21:16:30.256741+00:00",
+  "updated_at": "2026-12-04T10:53:19.053656+00:00",
   "indices": [
     {
       "name": "S&P 500",
@@ -86,11 +86,11 @@
       "name": "에너지",
       "symbol": "xle.us",
       "as_of_date": "2026-12-03",
-      "close": 62.82,
-      "change": -0.82,
-      "change_pct": -1.29,
-      "change_pct_5d": 3.15,
-      "change_pct_20d": -1.1
+      "close": 62.83,
+      "change": -0.81,
+      "change_pct": -1.27,
+      "change_pct_5d": 3.17,
+      "change_pct_20d": -1.09
     },
     {
       "ticker": "XLF",
