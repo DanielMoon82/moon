@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T06:37:08.654379+00:00",
+ "updated_at": "2026-12-07T20:15:32.704313+00:00",
  "trading_date": "2026-12-07",
  "market_open": false,
  "indices": [
@@ -8,12 +8,7 @@
    "name": "코스피",
    "prev_close": 5241.55,
    "value": 5223.94,
-   "points": [
-    {
-     "t": "15:37",
-     "v": 5223.94
-    }
-   ],
+   "points": [],
    "change": -17.61,
    "change_pct": -0.34,
    "high": 5341.44,
@@ -25,12 +20,7 @@
    "name": "코스닥",
    "prev_close": 711.39,
    "value": 707.27,
-   "points": [
-    {
-     "t": "15:37",
-     "v": 707.27
-    }
-   ],
+   "points": [],
    "change": -4.12,
    "change_pct": -0.58,
    "high": 728.71,
