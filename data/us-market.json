@@ -1,39 +1,39 @@
 {
-  "as_of_date": "2026-12-07",
-  "updated_at": "2026-12-08T07:22:01.111511+00:00",
+  "as_of_date": "2026-12-08",
+  "updated_at": "2026-12-09T06:18:18.180659+00:00",
   "indices": [
     {
       "name": "S&P 500",
       "short": "S&P",
       "symbol": "^spx",
-      "as_of_date": "2026-12-07",
-      "close": 7222.54,
-      "change": -74.53,
-      "change_pct": -1.02,
-      "change_pct_5d": -1.66,
-      "change_pct_20d": -2.09
+      "as_of_date": "2026-12-08",
+      "close": 7257.08,
+      "change": 34.54,
+      "change_pct": 0.48,
+      "change_pct_5d": -1.99,
+      "change_pct_20d": -3.88
     },
     {
       "name": "나스닥 종합",
       "short": "나스닥",
       "symbol": "^ndq",
-      "as_of_date": "2026-12-07",
-      "close": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49,
-      "change_pct_5d": -2.67,
-      "change_pct_20d": -3.07
+      "as_of_date": "2026-12-08",
+      "close": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84,
+      "change_pct_5d": -3.12,
+      "change_pct_20d": -4.86
     },
     {
       "name": "다우존스",
       "short": "다우",
       "symbol": "^dji",
-      "as_of_date": "2026-12-07",
-      "close": 50420.61,
-      "change": -340.18,
-      "change_pct": -0.67,
-      "change_pct_5d": -0.79,
-      "change_pct_20d": -1.69
+      "as_of_date": "2026-12-08",
+      "close": 50738.8,
+      "change": 318.19,
+      "change_pct": 0.63,
+      "change_pct_5d": -0.39,
+      "change_pct_20d": -3.15
     }
   ],
   "sectors": [
@@ -41,122 +41,122 @@
       "ticker": "XLK",
       "name": "기술",
       "symbol": "xlk.us",
-      "as_of_date": "2026-12-07",
-      "close": 157.23,
-      "change": -3.58,
-      "change_pct": -2.23,
-      "change_pct_5d": -2.85,
-      "change_pct_20d": -4.56
+      "as_of_date": "2026-12-08",
+      "close": 159.55,
+      "change": 2.32,
+      "change_pct": 1.48,
+      "change_pct_5d": -3.62,
+      "change_pct_20d": -6.63
     },
     {
       "ticker": "XLC",
       "name": "커뮤니케이션",
       "symbol": "xlc.us",
-      "as_of_date": "2026-12-07",
-      "close": 109.91,
-      "change": 1.88,
-      "change_pct": 1.74,
-      "change_pct_5d": 0.59,
-      "change_pct_20d": 4.89
+      "as_of_date": "2026-12-08",
+      "close": 111.77,
+      "change": 1.86,
+      "change_pct": 1.69,
+      "change_pct_5d": 0.79,
+      "change_pct_20d": 4.11
     },
     {
       "ticker": "XLY",
       "name": "경기소비재",
       "symbol": "xly.us",
-      "as_of_date": "2026-12-07",
-      "close": 117.33,
-      "change": -2.62,
-      "change_pct": -2.18,
-      "change_pct_5d": -2.46,
-      "change_pct_20d": -0.21
+      "as_of_date": "2026-12-08",
+      "close": 117.19,
+      "change": -0.14,
+      "change_pct": -0.12,
+      "change_pct_5d": -3.48,
+      "change_pct_20d": -3.16
     },
     {
       "ticker": "XLP",
       "name": "필수소비재",
       "symbol": "xlp.us",
-      "as_of_date": "2026-12-07",
-      "close": 92.45,
-      "change": -0.17,
-      "change_pct": -0.18,
-      "change_pct_5d": 1.36,
-      "change_pct_20d": 2.63
+      "as_of_date": "2026-12-08",
+      "close": 91.98,
+      "change": -0.47,
+      "change_pct": -0.51,
+      "change_pct_5d": 1.61,
+      "change_pct_20d": 1.2
     },
     {
       "ticker": "XLE",
       "name": "에너지",
       "symbol": "xle.us",
-      "as_of_date": "2026-12-07",
-      "close": 62.49,
-      "change": -0.42,
-      "change_pct": -0.67,
-      "change_pct_5d": 0.43,
-      "change_pct_20d": 1.41
+      "as_of_date": "2026-12-08",
+      "close": 62.66,
+      "change": 0.17,
+      "change_pct": 0.27,
+      "change_pct_5d": -0.68,
+      "change_pct_20d": 1.16
     },
     {
       "ticker": "XLF",
       "name": "금융",
       "symbol": "xlf.us",
-      "as_of_date": "2026-12-07",
-      "close": 56.25,
-      "change": -0.2,
-      "change_pct": -0.35,
-      "change_pct_5d": -1.09,
-      "change_pct_20d": -1.59
+      "as_of_date": "2026-12-08",
+      "close": 56.37,
+      "change": 0.12,
+      "change_pct": 0.21,
+      "change_pct_5d": -0.83,
+      "change_pct_20d": -2.79
     },
     {
       "ticker": "XLV",
       "name": "헬스케어",
       "symbol": "xlv.us",
-      "as_of_date": "2026-12-07",
-      "close": 185.34,
-      "change": -0.04,
-      "change_pct": -0.02,
-      "change_pct_5d": 1.11,
-      "change_pct_20d": 0.29
+      "as_of_date": "2026-12-08",
+      "close": 185.1,
+      "change": -0.24,
+      "change_pct": -0.13,
+      "change_pct_5d": 2.38,
+      "change_pct_20d": -1.72
     },
     {
       "ticker": "XLI",
       "name": "산업재",
       "symbol": "xli.us",
-      "as_of_date": "2026-12-07",
-      "close": 166.91,
-      "change": -3.74,
-      "change_pct": -2.19,
-      "change_pct_5d": -0.02,
-      "change_pct_20d": 2.61
+      "as_of_date": "2026-12-08",
+      "close": 166.77,
+      "change": -0.14,
+      "change_pct": -0.08,
+      "change_pct_5d": -1.91,
+      "change_pct_20d": -1.26
     },
     {
       "ticker": "XLB",
       "name": "소재",
       "symbol": "xlb.us",
-      "as_of_date": "2026-12-07",
-      "close": 51.72,
-      "change": -0.87,
-      "change_pct": -1.65,
-      "change_pct_5d": -0.23,
-      "change_pct_20d": -0.44
+      "as_of_date": "2026-12-08",
+      "close": 51.13,
+      "change": -0.59,
+      "change_pct": -1.14,
+      "change_pct_5d": -1.1,
+      "change_pct_20d": -3.42
     },
     {
       "ticker": "XLU",
       "name": "유틸리티",
       "symbol": "xlu.us",
-      "as_of_date": "2026-12-07",
-      "close": 44.16,
-      "change": -0.25,
-      "change_pct": -0.56,
-      "change_pct_5d": 1.38,
-      "change_pct_20d": 2.39
+      "as_of_date": "2026-12-08",
+      "close": 43.72,
+      "change": -0.44,
+      "change_pct": -1.0,
+      "change_pct_5d": -0.39,
+      "change_pct_20d": -0.16
     },
     {
       "ticker": "XLRE",
       "name": "부동산",
       "symbol": "xlre.us",
-      "as_of_date": "2026-12-07",
-      "close": 44.19,
-      "change": -0.17,
-      "change_pct": -0.38,
-      "change_pct_5d": 1.14,
-      "change_pct_20d": 0.43
+      "as_of_date": "2026-12-08",
+      "close": 44.07,
+      "change": -0.12,
+      "change_pct": -0.27,
+      "change_pct_5d": 1.17,
+      "change_pct_20d": -1.28
     }
   ]
 }
