@@ -1,38 +1,28 @@
 {
- "updated_at": "2026-12-11T01:01:29.945384+00:00",
+ "updated_at": "2026-12-12T01:05:09.055801+00:00",
  "trading_date": "2026-12-11",
- "market_open": true,
+ "market_open": false,
  "indices": [
   {
    "code": "KOSPI",
    "name": "코스피",
    "prev_close": 5351.09,
-   "value": 5176.89,
-   "points": [
-    {
-     "t": "10:01",
-     "v": 5176.89
-    }
-   ],
-   "change": -174.2,
-   "change_pct": -3.26,
+   "value": 5064.32,
+   "points": [],
+   "change": -286.77,
+   "change_pct": -5.36,
    "high": 5192.66,
-   "low": 5109.02,
+   "low": 5064.08,
    "open": 5139.76
   },
   {
    "code": "KOSDAQ",
    "name": "코스닥",
    "prev_close": 733.78,
-   "value": 719.36,
-   "points": [
-    {
-     "t": "10:01",
-     "v": 719.36
-    }
-   ],
-   "change": -14.42,
-   "change_pct": -1.97,
+   "value": 707.88,
+   "points": [],
+   "change": -25.9,
+   "change_pct": -3.53,
    "high": 721.08,
    "low": 702.59,
    "open": 709.22
