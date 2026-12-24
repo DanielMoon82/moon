@@ -1,97 +1,97 @@
 {
- "updated_at": "2026-12-24T16:53:32.617452+00:00",
+ "updated_at": "2026-12-24T22:15:19.740558+00:00",
  "portals": {
   "nate": {
    "name": "네이트",
    "keywords": [
     {
-     "t": "가비, 결혼 임신 발표",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B0%80%EB%B9%84%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0"
+     "t": "МКХК ДыУрРЯ ЙЬЛч",
+     "u": "https://search.nate.com/search/all.html?q=%D0%9C%D0%9A%D0%A5%D0%9A%20%D0%94%D1%8B%D0%A3%D1%80%D0%A0%D0%AF%20%D0%99%D0%AC%D0%9B%D1%87"
     },
     {
-     "t": "공공기관 이전 반대",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84"
+     "t": "РЬБдЧбЂОМжКё, ОчАЁ 2ММ ОаЙк",
+     "u": "https://search.nate.com/search/all.html?q=%D0%A0%D0%AC%D0%91%D0%B4%D0%A7%D0%B1%20%D0%9C%D0%B6%D0%9A%D1%91%20%D0%9E%D1%87%D0%90%D0%81"
     },
     {
-     "t": "미스터 트롯4",
-     "u": "https://search.nate.com/search/all.html?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF4"
+     "t": "ИЧУМНКХЭ РЏГЊРЬЦМЕх УЪДыЙк",
+     "u": "https://search.nate.com/search/all.html?q=%D0%98%D0%A7%D0%A3%D0%9C%D0%9D%D0%9A%D0%A5%D0%AD%20%D0%A0%D0%8F%D0%93%D0%8A%D0%A0%D0%AC%D0%A6%D0%9C%D0%95%D1%85%20%D0%A3%D0%AA%D0%94%D1%8B%D0%99%D0%BA"
     },
     {
-     "t": "김세진 감독, SOOP 위기 극복 가능성",
-     "u": "https://search.nate.com/search/all.html?q=SOOP%20%EA%B9%80%EC%84%B8%EC%A7%84%20%EA%B0%90%EB%8F%85"
+     "t": "ЦЎЗГЧС ЙнЕЕУМ Й§ АХКЮБЧ НУЛч",
+     "u": "https://search.nate.com/search/all.html?q=%D0%A6%D0%8E%D0%97%D0%93%D0%A7%D0%A1%20%D0%99%D0%BD%D0%95%D0%95%D0%A3%D0%9C%20%D0%90%D0%A5%D0%9A%D0%AE%D0%91%D0%A7"
     },
     {
-     "t": "이상민 이혜영 40억 관련 사실 아니다",
-     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%EC%83%81%EB%AF%BC%20%EC%9D%B4%ED%98%9C%EC%98%81%2040%EC%96%B5"
+     "t": "СЖШёДы ЙнДы УЛМвГт ЧрСј",
+     "u": "https://search.nate.com/search/all.html?q=%D0%A1%D0%96%D0%A8%D1%91%D0%94%D1%8B"
     },
     {
-     "t": "국민연금 국내주식 투자 축소",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%20%EA%B5%AD%EB%82%B4%EC%A3%BC%EC%8B%9D%20%ED%88%AC%EC%9E%90"
+     "t": "ЙЋПЊ ШоРќ ПЌРх ЛѓНТ",
+     "u": "https://search.nate.com/search/all.html?q=%D0%99%D0%8B%D0%9F%D0%8A%20%D0%A8%D0%BE%D0%A0%D1%9C%20%D0%9B%D1%93%D0%9D%D0%A2"
     },
     {
-     "t": "관세사 AI 부정행위 의혹",
-     "u": "https://search.nate.com/search/all.html?q=AI%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84%20%EC%9D%98%ED%98%B9"
+     "t": "МКХКР§ ДЋЁЄЧбЦФЁЄЦјМГ",
+     "u": "https://search.nate.com/search/all.html?q=%D0%9C%D0%9A%D0%A5%D0%9A%D0%A0%C2%A7%20%D0%94%D0%8B"
     },
     {
-     "t": "김경록, 트로트 새출발",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B9%80%EA%B2%BD%EB%A1%9D"
+     "t": "ТїНТПј МГЧі, А­ЗФЧЯАд УжДы МіЧ§Рк",
+     "u": "https://search.nate.com/search/all.html?q=%D0%A3%D0%95%D0%A3%D0%95%D0%A8%D1%97%20%D0%90%C2%AD%D0%97%D0%A4%D0%A7%D0%AF%D0%90%D0%B4"
     },
     {
-     "t": "명동 크리스마스 인파",
-     "u": "https://search.nate.com/search/all.html?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%9D%B8%ED%8C%8C%20%EA%B1%B0%EB%A6%AC"
+     "t": "ОіИЖАЁ ЙЬУЦОюПф",
+     "u": "https://search.nate.com/search/all.html?q=%D0%9E%D1%96%D0%98%D0%96%D0%90%D0%81%20%D0%99%D0%AC%D0%A3%D0%A6%D0%9E%D1%8E%D0%9F%D1%84"
     },
     {
-     "t": "정관장 단독 선두 탈환",
-     "u": "https://search.nate.com/search/all.html?q=%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8B%A8%EB%8F%85%20%EC%84%A0%EB%91%90"
+     "t": "РЬСіПЕ РЬХѕНК РЮА­ ОюЗСПіСГДй.",
+     "u": "https://search.nate.com/search/all.html?q=%D0%A0%D0%AC%D0%A5%D1%95%D0%9D%D0%9A%20%D0%A0%D0%AE%D0%90%C2%AD%20%D0%9E%D1%8E%D0%97%D0%A6%D0%90%D0%B4"
     }
    ],
-   "updated_at": "2026-12-24T16:53:32.617452+00:00"
+   "updated_at": "2026-12-24T22:15:19.740558+00:00"
   },
   "naver_news": {
    "name": "네이버 뉴스",
    "keywords": [
     {
-     "t": "헌법전문가들 \"조희대 정말 '부작위'만 했나\" \"기자님 재판이라면?\"",
-     "u": "https://n.news.naver.com/article/006/0000139433?ntype=RANKING"
+     "t": "“팀장 안하면 안될까요” 승진도 싫다는데…40년 리더의 조언은",
+     "u": "https://n.news.naver.com/article/009/0005782589?ntype=RANKING"
     },
     {
-     "t": "전국·해외 교수·연구자 1024명 \"조희대, 정년 전에 파면하라\"",
-     "u": "https://n.news.naver.com/article/006/0000139430?ntype=RANKING"
+     "t": "“노무현 따라가길 간절히 바란다” 자유발언서 망언, 공격받자 당사자는…",
+     "u": "https://n.news.naver.com/article/009/0005782592?ntype=RANKING"
     },
     {
-     "t": "연세대 학생 7명이 학생총회에 던진 질문 \"대학사회 호명 민주주의, 참담하게 협소\"",
-     "u": "https://n.news.naver.com/article/006/0000139399?ntype=RANKING"
+     "t": "안면 거상 수술 무려 9시간… 김송 “수면마취 중 깨어났다”",
+     "u": "https://n.news.naver.com/article/009/0005782412?ntype=RANKING"
     },
     {
-     "t": "'천천히 강렬하게', 이 시대는 강한 이야기가 필요한 시대인가",
-     "u": "https://n.news.naver.com/article/006/0000139432?ntype=RANKING"
+     "t": "[단독] “비행기 도착하고 화물 찾기까지 23시간”...대한항공 터미널서 무슨 일이",
+     "u": "https://n.news.naver.com/article/009/0005782382?ntype=RANKING"
     },
     {
-     "t": "탄핵 규탄 대학생 \"우린 윤어게인도 극우도 아냐\" 호소…JTBC 기자 \"정치 묻히지 않으려 노력\"",
-     "u": "https://n.news.naver.com/article/006/0000139429?ntype=RANKING"
+     "t": "[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다",
+     "u": "https://n.news.naver.com/article/009/0005782602?ntype=RANKING"
     },
     {
-     "t": "“오나라 맞나” 달라진 인상에 눈길… 모습 보니?",
-     "u": "https://n.news.naver.com/article/346/0000120853?ntype=RANKING"
+     "t": "김민석 친형, 대학생들 향해 “반지성의 극치…美 뒷배 공작 의심”",
+     "u": "https://n.news.naver.com/article/025/0003575107?ntype=RANKING"
     },
     {
-     "t": "“매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’",
-     "u": "https://n.news.naver.com/article/346/0000120828?ntype=RANKING"
+     "t": "남편 몰래 2억 쓰더니…집 나간 아내, 홀복 입고 나타난 곳",
+     "u": "https://n.news.naver.com/article/025/0003574999?ntype=RANKING"
     },
     {
-     "t": "“여자친구 갈비뼈 부러뜨렸다” 최홍만 충격 고백… 무슨 사연?",
-     "u": "https://n.news.naver.com/article/346/0000120864?ntype=RANKING"
+     "t": "바지락탕 ‘여탕’ 알탕은 ‘남탕’…“불쾌” 포장마차 메뉴판에 시끌",
+     "u": "https://n.news.naver.com/article/025/0003574925?ntype=RANKING"
     },
     {
-     "t": "“자꾸 옷 벗게 돼” 유이 고백… ‘이 방법’으로 다이어트한 덕분",
-     "u": "https://n.news.naver.com/article/346/0000120866?ntype=RANKING"
+     "t": "대한민국 민주주의, 새 주인이 온다",
+     "u": "https://n.news.naver.com/article/025/0003575181?ntype=RANKING"
     },
     {
-     "t": "“수술만 9시간” 안면거상술 받은 김송, 모습 봤더니?",
-     "u": "https://n.news.naver.com/article/346/0000120867?ntype=RANKING"
+     "t": "‘일타강사’ 이지영 “이투스 인강 진행 어렵게 됐다”…무슨 일",
+     "u": "https://n.news.naver.com/article/025/0003575113?ntype=RANKING"
     }
    ],
-   "updated_at": "2026-12-24T16:53:32.617452+00:00"
+   "updated_at": "2026-12-24T22:15:19.740558+00:00"
   },
   "zum": {
    "name": "줌",
@@ -115,58 +115,74 @@
    "name": "디시인사이드",
    "keywords": [
     {
-     "t": "한동훈 페북(용기낸 학생들과 비겁한 대통령. 이재명 대통령, 숨지 말고 결자해지하라)",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494657&_dcbest=1&page=1"
+     "t": "JTBC) 한은 노조, 5만원권에 등장한 이재명 조롱",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494785&_dcbest=1&page=1"
     },
     {
-     "t": "러심슈난",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494655&_dcbest=1&page=1"
+     "t": "조상규 변호사) 1월 초에 인용 결정이 나올 것으로 예상 이제 남은 것은 속도",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494783&_dcbest=1&page=1"
     },
     {
-     "t": "내년 달리는 6개구단 예상 라인업",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494653&_dcbest=1&page=1"
+     "t": "싱글벙글..조선 총독부 내부 사진",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494781&_dcbest=1&page=1"
     },
     {
-     "t": "새겨들어야할 볼쉬의 명언모음",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494651&_dcbest=1&page=1"
+     "t": "극우의 해운대와 실제 해운대 ㅋㅋㅋ",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494779&_dcbest=1&page=1"
     },
     {
-     "t": "우리나라가 아직 살만한 이유",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494649&_dcbest=1&page=1"
+     "t": "극우 성수동과 실제 성수동 ㅋㅋ",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494777&_dcbest=1&page=1"
     },
     {
-     "t": "대학생들이 저장한 '에브리타임' 인기글, 10개 중 7개는 취업 꿀팁",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494647&_dcbest=1&page=1"
+     "t": "잼파파 트위터 중독 치료의 소식 ㅋㅋㅋㅋ",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494775&_dcbest=1&page=1"
     },
     {
-     "t": "솔직히 일반인이 일본 가볼만한 곳은 단 4곳",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494645&_dcbest=1&page=1"
+     "t": "[정보] 귀신 들린 싼타페, 한국에선 리콜되지 않은 이유 (필독)",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494773&_dcbest=1&page=1"
     },
     {
-     "t": "시국냥이들 논리대로면 SKY 학부생들보다",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494643&_dcbest=1&page=1"
+     "t": "조희대 인사권 박탈··· 2억 대 뇌물 혐의 文 전 대통령 ‘초긴장’",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494771&_dcbest=1&page=1"
     },
     {
-     "t": "와들와들 현재 일본에서 난리나고 있는 시위.jpg",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494641&_dcbest=1&page=1"
+     "t": "가수 이승철 근황",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494769&_dcbest=1&page=1"
     },
     {
-     "t": "직원 5명짜리 회사가 올리브영,아마존 1위 찍는 이유",
-     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494639&_dcbest=1&page=1"
+     "t": "어흐어흐 에이전트 '체위' 벤치마크",
+     "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=494767&_dcbest=1&page=1"
     }
    ],
-   "updated_at": "2026-12-24T16:53:32.617452+00:00"
+   "updated_at": "2026-12-24T22:15:19.740558+00:00"
   },
   "google": {
    "name": "구글",
    "keywords": [
     {
-     "t": "fc온라인",
-     "u": "https://www.google.com/search?q=fc%EC%98%A8%EB%9D%BC%EC%9D%B8"
+     "t": "표승주",
+     "u": "https://www.google.com/search?q=%ED%91%9C%EC%8A%B9%EC%A3%BC"
     },
     {
-     "t": "천천히 강렬하게 파트3",
-     "u": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
+     "t": "대구날씨",
+     "u": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
+    },
+    {
+     "t": "roblox",
+     "u": "https://www.google.com/search?q=roblox"
+    },
+    {
+     "t": "엘레나 리바키나",
+     "u": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
+    },
+    {
+     "t": "피파",
+     "u": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
+    },
+    {
+     "t": "네이버 시계",
+     "u": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EC%8B%9C%EA%B3%84"
     },
     {
      "t": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
@@ -183,25 +199,9 @@
     {
      "t": "서장훈",
      "u": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
-    },
-    {
-     "t": "유럽 중앙은행",
-     "u": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
-    },
-    {
-     "t": "중소벤처기업진흥공단",
-     "u": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
-    },
-    {
-     "t": "이상민",
-     "u": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
-    },
-    {
-     "t": "india national cricket team vs sri lanka national cricket team match scorecard",
-     "u": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
     }
    ],
-   "updated_at": "2026-12-24T16:53:32.617452+00:00"
+   "updated_at": "2026-12-24T22:15:19.740558+00:00"
   }
  }
 }
