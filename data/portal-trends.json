@@ -1,97 +1,97 @@
 {
- "updated_at": "2026-12-30T11:22:39.430631+00:00",
+ "updated_at": "2026-12-30T18:46:39.999264+00:00",
  "portals": {
   "nate": {
    "name": "네이트",
    "keywords": [
     {
-     "t": "이정현 후보자 국민 눈높이 맞춰 판단",
-     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5%20%ED%9B%84%EB%B3%B4%EC%9E%90"
+     "t": "유재석, 연예대상 최선 다할 것",
+     "u": "https://search.nate.com/search/all.html?q=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
     },
     {
-     "t": "방미통위, YTN 승인 취소",
-     "u": "https://search.nate.com/search/all.html?q=%EB%B0%A9%EB%AF%B8%ED%86%B5%EC%9C%84%20YTN%20%EC%B7%A8%EC%86%8C"
+     "t": "조희대 탄핵 반대 결의",
+     "u": "https://search.nate.com/search/all.html?q=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
     },
     {
-     "t": "SBS 연예대상 참석자들",
-     "u": "https://search.nate.com/search/all.html?q=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EC%B0%B8%EC%84%9D%ED%95%9C"
+     "t": "한국전력 4연승 질주",
+     "u": "https://search.nate.com/search/all.html?q=%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%204%EC%97%B0%EC%8A%B9%20%EC%A7%88%EC%A3%BC"
     },
     {
-     "t": "이태석, 1년 만에 K리그 복귀",
-     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%ED%83%9C%EC%84%9D%201%EB%85%84%20%EB%A7%8C%EC%97%90"
+     "t": "나는 솔로 연애 부재",
+     "u": "https://search.nate.com/search/all.html?q=%EB%82%98%EB%8A%94%20%EC%86%94%EB%A1%9C"
     },
     {
-     "t": "대법원장 탄핵 중단 촉구",
-     "u": "https://search.nate.com/search/all.html?q=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%A4%91%EB%8B%A8"
+     "t": "함은정, 시댁에 감사의 눈물",
+     "u": "https://search.nate.com/search/all.html?q=%ED%95%A8%EC%9D%80%EC%A0%95"
     },
     {
-     "t": "최윤범 회장 불기소 결정",
-     "u": "https://search.nate.com/search/all.html?q=%EC%B5%9C%EC%9C%A4%EB%B2%94%20%EA%B3%A0%EB%A0%A4%EC%95%84%EC%97%B0%20%ED%9A%8C%EC%9E%A5"
+     "t": "교황, 미·쿠바 대화 나서야",
+     "u": "https://search.nate.com/search/all.html?q=%EA%B5%90%ED%99%A9%20%EC%BF%A0%EB%B0%94%20%EB%8C%80%ED%99%94"
     },
     {
-     "t": "티빙 과태료 1125만원",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B3%BC%ED%83%9C%EB%A3%8C%201125%EB%A7%8C%EC%9B%90"
+     "t": "김재명 명예회장 별세",
+     "u": "https://search.nate.com/search/all.html?q=%EA%B9%80%EC%9E%AC%EB%AA%85%20%EB%AA%85%EC%98%88%ED%9A%8C%EC%9E%A5%20%EB%B3%84%EC%84%B8"
     },
     {
-     "t": "직원들 앞에서 망치로 컴퓨터 파손",
-     "u": "https://search.nate.com/search/all.html?q=%EB%A7%9D%EC%B9%98%EB%A1%9C%20%EC%8E%88%EC%88%98%ED%95%99%20%EB%8C%80%ED%91%9C"
+     "t": "김정은 지원 발전",
+     "u": "https://search.nate.com/search/all.html?q=%EA%B9%80%EC%A0%95%EC%9D%80%20%EC%A7%80%EC%9B%90%20%EB%B0%9C%EC%A0%84"
     },
     {
-     "t": "공형진, 건보료 체납 후 폐업 예정",
-     "u": "https://search.nate.com/search/all.html?q=%EA%B1%B4%EB%B3%B4%EB%A3%8C%20%EC%B2%B4%EB%82%A9%20%ED%9B%84"
+     "t": "유진이엔티 YTN 승인 반발 소송",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9C%A0%EC%A7%84%EC%9D%B4%EC%97%94%ED%8B%B0%20YTN%20%EC%8A%B9%EC%9D%B8"
     },
     {
-     "t": "체감 영하 20도 한파 주의",
-     "u": "https://search.nate.com/search/all.html?q=%EC%B2%B4%EA%B0%90%20%EC%98%81%ED%95%98%2020%EB%8F%84"
+     "t": "윤선우",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9C%A4%EC%84%A0%EC%9A%B0"
     }
    ],
-   "updated_at": "2026-12-30T11:22:39.430631+00:00"
+   "updated_at": "2026-12-30T18:46:39.999264+00:00"
   },
   "naver_news": {
    "name": "네이버 뉴스",
    "keywords": [
     {
-     "t": "“너무 힘들어” 대장내시경 꺼렸는데 韓 연구진 일냈다…대변 DNA 검사 주목 [헬시타임]",
-     "u": "https://n.news.naver.com/article/011/0004697799?ntype=RANKING"
+     "t": "나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”&#8943;李대통령, 한준호 장관, 도교육감에 해명 요구",
+     "u": "https://n.news.naver.com/article/087/0001241580?ntype=RANKING"
     },
     {
-     "t": "“1인당 60만원 드립니다” 46~64세만 해당…새해부터 ‘효도수당’ 준다는 ‘이곳’",
-     "u": "https://n.news.naver.com/article/011/0004698110?ntype=RANKING"
+     "t": "노란우산, 주민등록번호·운전면허번호·여권번호·건강 정보 등 각종 민감정보 유출 추가 확인…사업장 정보도 탈취 당해",
+     "u": "https://n.news.naver.com/article/087/0001241585?ntype=RANKING"
     },
     {
-     "t": "[단독] “한은 세종으로 옮기면 정부 세입 5000억 이상 감소”",
-     "u": "https://n.news.naver.com/article/011/0004698066?ntype=RANKING"
+     "t": "'서울 연세대 졸업' 기재해 학력 부풀리기 논란 일었던 한준호 장관&#8943;모교인 원주 미래캠퍼스 총학에 사과문 전달",
+     "u": "https://n.news.naver.com/article/087/0001241665?ntype=RANKING"
     },
     {
-     "t": "“전례 없는 위험, 이러다 큰일 난다”…결국 ‘비상사태’ 선포한 美 4개 주",
-     "u": "https://n.news.naver.com/article/011/0004698198?ntype=RANKING"
+     "t": "홍준표 “4·19혁명 다시 일어나지 말라는 보장 있나&#8943;국가 시스템 파괴되고 권력의 사유화 급격히 진행\"",
+     "u": "https://n.news.naver.com/article/087/0001241736?ntype=RANKING"
     },
     {
-     "t": "“중학생도 하이닉스 얘기할 때 알아챘어야”…애널리스트의 반성문 [줍줍리포트]",
-     "u": "https://n.news.naver.com/article/011/0004697973?ntype=RANKING"
+     "t": "“李대통령과 두 아들 모두 병역 면제”&#8943;허위글 올린 이수정 경기대 교수 해임",
+     "u": "https://n.news.naver.com/article/087/0001241553?ntype=RANKING"
     },
     {
-     "t": "“결혼 사실 숨겼다” 전 연인에 ‘영상 유포·가족 살해’ 협박…흉기 들고 찾아온 50대男",
-     "u": "https://n.news.naver.com/article/081/0003713628?ntype=RANKING"
+     "t": "\"삼성전자, 이렇게 벌 줄 몰랐다\"…고개 숙인 증권가의 '이례적 고백'",
+     "u": "https://n.news.naver.com/article/018/0006432902?ntype=RANKING"
     },
     {
-     "t": "“미친 짓, 역겹다” 퇴직 경찰 뽑아 외국인들 감시하겠다는 이곳…대체 왜",
-     "u": "https://n.news.naver.com/article/081/0003713560?ntype=RANKING"
+     "t": "전화 한 통 남기고 사라진 남성…상자 열어보니 9000만원 [따전소]",
+     "u": "https://n.news.naver.com/article/018/0006432960?ntype=RANKING"
     },
     {
-     "t": "“중학생이 점심시간에 하이닉스 이야기를…그때 알았어야” 증권사의 반성문 [내가샀다]",
-     "u": "https://n.news.naver.com/article/081/0003713511?ntype=RANKING"
+     "t": "\"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설",
+     "u": "https://n.news.naver.com/article/018/0006432769?ntype=RANKING"
     },
     {
-     "t": "‘환생’ 인정받은 美태생 11세 소년, 몽골 불교지도자 즉위…中 반발한 이유 [포착]",
-     "u": "https://n.news.naver.com/article/081/0003713620?ntype=RANKING"
+     "t": "'구해줘 홈즈' 나오길래 믿었더니...\"52억 전세 사기 분통\"",
+     "u": "https://n.news.naver.com/article/018/0006433027?ntype=RANKING"
     },
     {
-     "t": "버스기사들, 망설임 없이 운전대 내려놔…쓰러진 시민 이틀연속 구조 “큰일 하셨다” (영상)",
-     "u": "https://n.news.naver.com/article/081/0003713593?ntype=RANKING"
+     "t": "\"학력 콤플렉스\" 한준호, 연세대 미래캠 후배들에 사과",
+     "u": "https://n.news.naver.com/article/018/0006432861?ntype=RANKING"
     }
    ],
-   "updated_at": "2026-12-30T11:22:39.430631+00:00"
+   "updated_at": "2026-12-30T18:46:39.999264+00:00"
   },
   "zum": {
    "name": "줌",
@@ -161,47 +161,47 @@
    "name": "구글",
    "keywords": [
     {
-     "t": "미스터트롯4",
-     "u": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4"
+     "t": "의료",
+     "u": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
     },
     {
-     "t": "노무현",
-     "u": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+     "t": "new year&apos;s eve",
+     "u": "https://www.google.com/search?q=new%20year%26apos%3Bs%20eve"
     },
     {
-     "t": "울산 현대모비스 대 대구 한국가스공사",
-     "u": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+     "t": "새해 전야",
+     "u": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
     },
     {
-     "t": "스포츠",
-     "u": "https://www.google.com/search?q=%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+     "t": "사찰",
+     "u": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
     },
     {
-     "t": "노태문",
-     "u": "https://www.google.com/search?q=%EB%85%B8%ED%83%9C%EB%AC%B8"
+     "t": "올리브영",
+     "u": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
     },
     {
-     "t": "이정현 검찰 총장",
-     "u": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%20%EC%B4%9D%EC%9E%A5"
+     "t": "시그널",
+     "u": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
     },
     {
-     "t": "김태희",
-     "u": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%ED%9D%AC"
+     "t": "한양증권",
+     "u": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
     },
     {
-     "t": "보스턴 다이내믹스",
-     "u": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%20%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+     "t": "고독사",
+     "u": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
     },
     {
-     "t": "김경화",
-     "u": "https://www.google.com/search?q=%EA%B9%80%EA%B2%BD%ED%99%94"
+     "t": "lck",
+     "u": "https://www.google.com/search?q=lck"
     },
     {
-     "t": "이태석",
-     "u": "https://www.google.com/search?q=%EC%9D%B4%ED%83%9C%EC%84%9D"
+     "t": "비상식량",
+     "u": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
     }
    ],
-   "updated_at": "2026-12-30T11:22:39.430631+00:00"
+   "updated_at": "2026-12-30T18:46:39.999264+00:00"
   }
  }
 }
