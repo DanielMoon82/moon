@@ -1,39 +1,39 @@
 {
-  "as_of_date": "2026-12-28",
-  "updated_at": "2026-12-29T04:05:14.093716+00:00",
+  "as_of_date": "2026-12-29",
+  "updated_at": "2026-12-30T02:21:24.753595+00:00",
   "indices": [
     {
       "name": "S&P 500",
       "short": "S&P",
       "symbol": "^spx",
-      "as_of_date": "2026-12-28",
-      "close": 7418.97,
-      "change": -11.96,
-      "change_pct": -0.16,
-      "change_pct_5d": 1.61,
-      "change_pct_20d": 1.66
+      "as_of_date": "2026-12-29",
+      "close": 7393.4,
+      "change": -25.57,
+      "change_pct": -0.34,
+      "change_pct_5d": 0.6,
+      "change_pct_20d": 0.66
     },
     {
       "name": "나스닥 종합",
       "short": "나스닥",
       "symbol": "^ndq",
-      "as_of_date": "2026-12-28",
-      "close": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38,
-      "change_pct_5d": 0.81,
-      "change_pct_20d": 3.98
+      "as_of_date": "2026-12-29",
+      "close": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61,
+      "change_pct_5d": -0.32,
+      "change_pct_20d": 1.87
     },
     {
       "name": "다우존스",
       "short": "다우",
       "symbol": "^dji",
-      "as_of_date": "2026-12-28",
-      "close": 50481.92,
-      "change": -57.23,
-      "change_pct": -0.11,
-      "change_pct_5d": 1.83,
-      "change_pct_20d": -0.58
+      "as_of_date": "2026-12-29",
+      "close": 50455.94,
+      "change": -25.98,
+      "change_pct": -0.05,
+      "change_pct_5d": 1.32,
+      "change_pct_20d": -0.72
     }
   ],
   "sectors": [
