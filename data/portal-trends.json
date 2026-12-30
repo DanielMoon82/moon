@@ -1,97 +1,97 @@
 {
- "updated_at": "2026-12-29T21:56:53.164520+00:00",
+ "updated_at": "2026-12-30T02:20:23.372094+00:00",
  "portals": {
   "nate": {
    "name": "네이트",
    "keywords": [
     {
-     "t": "MBC 연예대상 3MC와 대상",
+     "t": "주택 신속공급 점검회의",
+     "u": "https://search.nate.com/search/all.html?q=%EC%A3%BC%ED%83%9D%20%EC%8B%A0%EC%86%8D%EA%B3%B5%EA%B8%89%20%EC%A0%90%EA%B2%80%ED%9A%8C%EC%9D%98"
+    },
+    {
+     "t": "박병은 3월 결혼",
+     "u": "https://search.nate.com/search/all.html?q=%EB%B0%95%EB%B3%91%EC%9D%80%203%EC%9B%94%20%EA%B2%B0%ED%98%BC"
+    },
+    {
+     "t": "김민석 대표의 발언 관찰",
+     "u": "https://search.nate.com/search/all.html?q=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%8C%80%ED%91%9C"
+    },
+    {
+     "t": "서울 이랜드, 토다 감독 선임",
+     "u": "https://search.nate.com/search/all.html?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20%ED%86%A0%EB%8B%A4"
+    },
+    {
+     "t": "MBC 연예대상 성과들",
      "u": "https://search.nate.com/search/all.html?q=MBC%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
     },
     {
-     "t": "조희대 탄핵 규탄 학생총회",
-     "u": "https://search.nate.com/search/all.html?q=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
+     "t": "SM 엑소 멤버 아니다",
+     "u": "https://search.nate.com/search/all.html?q=SM%20%EC%A0%84%EC%86%8D%EA%B3%84%EC%95%BD%20%EC%A2%85%EB%A3%8C"
     },
     {
-     "t": "쿠바, 美 공격 반대",
-     "u": "https://search.nate.com/search/all.html?q=%EC%BF%A0%EB%B0%94%20%E7%BE%8E"
+     "t": "민관금융 AX회의 열려",
+     "u": "https://search.nate.com/search/all.html?q=%EB%AF%BC%EA%B4%80%ED%95%A9%EB%8F%99%20%EA%B8%88%EC%9C%B5%EA%B6%8C%201%EC%B0%A8"
     },
     {
-     "t": "KCC EASL 4연승 확정",
-     "u": "https://search.nate.com/search/all.html?q=KCC%20EASL%20%ED%99%95%EC%A0%95"
+     "t": "이종석 전 헌법재판소장",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%EC%A2%85%EC%84%9D%20%EC%A0%84%20%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9E%A5"
     },
     {
-     "t": "예비 아빠 허경환 키 논란",
-     "u": "https://search.nate.com/search/all.html?q=%ED%97%88%EA%B2%BD%ED%99%98"
+     "t": "6일 연속 순매수행진",
+     "u": "https://search.nate.com/search/all.html?q=6%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84"
     },
     {
-     "t": "영하 제주 눈 은 수요일 제주 눈 으로 바꿉니다.",
-     "u": "https://search.nate.com/search/all.html?q=%EC%98%81%ED%95%98%20%EC%A0%9C%EC%A3%BC%20%EB%88%88"
-    },
-    {
-     "t": "최시훈 근황 공개",
-     "u": "https://search.nate.com/search/all.html?q=%EC%B5%9C%EC%8B%9C%ED%9B%88"
-    },
-    {
-     "t": "건설현장 탄소관리 지원",
-     "u": "https://search.nate.com/search/all.html?q=%EC%84%A4%ED%98%84"
-    },
-    {
-     "t": "장동혁 배지 떼기 공천권 보장",
-     "u": "https://search.nate.com/search/all.html?q=%EC%9E%A5%EB%8F%99%ED%98%81%20%EC%8B%B8%EC%9A%B0%EC%A7%80%20%EB%B0%B0%EC%A7%80"
-    },
-    {
-     "t": "강서구 20대 남성 추락사",
-     "u": "https://search.nate.com/search/all.html?q=20%EB%8C%80%20%EC%B6%94%EB%9D%BD%EC%82%AC%20%EB%B6%80%EA%B2%80"
+     "t": "북 경공장 준공",
+     "u": "https://search.nate.com/search/all.html?q=%E5%8C%97%20%EC%A4%80%EA%B3%B5"
     }
    ],
-   "updated_at": "2026-12-29T21:56:53.164520+00:00"
+   "updated_at": "2026-12-30T02:20:23.372094+00:00"
   },
   "naver_news": {
    "name": "네이버 뉴스",
    "keywords": [
     {
-     "t": "[단독] \"아버지 갑자기 변해\"...20대 여성에 가정 '풍비박산'",
-     "u": "https://n.news.naver.com/article/052/0002453732?ntype=RANKING"
+     "t": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
+     "u": "https://n.news.naver.com/article/056/0012322644?ntype=RANKING"
     },
     {
-     "t": "\"기각시 정계 은퇴\" 대여 공세...내부선 또 장동혁 퇴진론",
-     "u": "https://n.news.naver.com/article/052/0002453698?ntype=RANKING"
+     "t": "오늘 새벽 제주대 학생총회에서 총학생회장 탄핵 당해",
+     "u": "https://n.news.naver.com/article/056/0012322631?ntype=RANKING"
     },
     {
-     "t": "'90일 유예'도 끝...검사 '직접 수사' 역사 속으로",
-     "u": "https://n.news.naver.com/article/052/0002453749?ntype=RANKING"
+     "t": "내년부터 건강검진 통합…노인 의료급여 수급자도 동일 검진",
+     "u": "https://n.news.naver.com/article/056/0012322614?ntype=RANKING"
     },
     {
-     "t": "2차 이전 공공기관 16곳, 나주 혁신도시 집중 배치",
-     "u": "https://n.news.naver.com/article/052/0002453746?ntype=RANKING"
+     "t": "김정은 “미국, 적대 정책 철회시 못 지낼 것 없어…한국, 무조건 배척”",
+     "u": "https://n.news.naver.com/article/056/0012322766?ntype=RANKING"
     },
     {
-     "t": "방학·한파에도 대학가 '탄핵 규탄' 계속...내일 대표자회의",
-     "u": "https://n.news.naver.com/article/052/0002453745?ntype=RANKING"
+     "t": "“세금 없다더니 미국 ETF는 안 돼?”…새 ISA 계좌, 모르면 돈 버립니다 [잇슈 머니]",
+     "u": "https://n.news.naver.com/article/056/0012322645?ntype=RANKING"
     },
     {
-     "t": "성심당, 직원 손가락 절단 사고 발생...\"18시간 근무\" 주장도",
-     "u": "https://n.news.naver.com/article/018/0006432459?ntype=RANKING"
+     "t": "“너무 힘들어” 대장내시경 꺼렸는데 韓 연구진 일냈다…대변 DNA 검사 주목 [헬시타임]",
+     "u": "https://n.news.naver.com/article/011/0004697799?ntype=RANKING"
     },
     {
-     "t": "\"연봉 1억 넘으면 나라가 웃는다?\"…2000만원 오르면 세금 704만원 더 낸다",
-     "u": "https://n.news.naver.com/article/018/0006432380?ntype=RANKING"
+     "t": "차승원도 “3년 넘게 안 먹어” 하나만 먹어도 ‘나트륨 폭발’…한국인 소울푸드 ‘이것’ [헬시타임]",
+     "u": "https://n.news.naver.com/article/011/0004697739?ntype=RANKING"
     },
     {
-     "t": "“옷 벗기려 하고 머리카락 태워”…여성 집단폭행한 10대들, 이유가",
-     "u": "https://n.news.naver.com/article/018/0006432471?ntype=RANKING"
+     "t": "성격이 가장 중요하긴 한데…“키 178cm·연봉 8000만원 남편 원해요”",
+     "u": "https://n.news.naver.com/article/011/0004697833?ntype=RANKING"
     },
     {
-     "t": "금값 폭등에 손님들 금 1200돈 '꿀꺽'…종로서 벌어진 일",
-     "u": "https://n.news.naver.com/article/018/0006432469?ntype=RANKING"
+     "t": "연봉 1억 ‘신의 직장’이라더니 “성과급은 4000만원입니다”…은행권 돈잔치 시동",
+     "u": "https://n.news.naver.com/article/011/0004697760?ntype=RANKING"
     },
     {
-     "t": "현대家 며느리 노현정, 20년만 유튜버로 활동 재개",
-     "u": "https://n.news.naver.com/article/018/0006432466?ntype=RANKING"
+     "t": "SK하이닉스 영업익 100조 전망에도 목표가 300만→190만 원 [이런국장 저런주식]",
+     "u": "https://n.news.naver.com/article/011/0004697846?ntype=RANKING"
     }
    ],
-   "updated_at": "2026-12-29T21:56:53.164520+00:00"
+   "updated_at": "2026-12-30T02:20:23.372094+00:00"
   },
   "zum": {
    "name": "줌",
@@ -161,47 +161,47 @@
    "name": "구글",
    "keywords": [
     {
-     "t": "브리스틀 시티 대 스토크 시티",
-     "u": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%8A%A4%ED%86%A0%ED%81%AC%20%EC%8B%9C%ED%8B%B0"
+     "t": "오윤아",
+     "u": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
     },
     {
-     "t": "kia 타이거즈",
-     "u": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
+     "t": "경유",
+     "u": "https://www.google.com/search?q=%EA%B2%BD%EC%9C%A0"
     },
     {
-     "t": "everton vs man city",
-     "u": "https://www.google.com/search?q=everton%20vs%20man%20city"
+     "t": "대동기어",
+     "u": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99%EA%B8%B0%EC%96%B4"
     },
     {
-     "t": "원자력 잠수함",
-     "u": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+     "t": "이란",
+     "u": "https://www.google.com/search?q=%EC%9D%B4%EB%9E%80"
     },
     {
-     "t": "스완지 시티 대 qpr",
-     "u": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20qpr"
+     "t": "대장-홍대선",
+     "u": "https://www.google.com/search?q=%EB%8C%80%EC%9E%A5-%ED%99%8D%EB%8C%80%EC%84%A0"
     },
     {
-     "t": "김대유",
-     "u": "https://www.google.com/search?q=%EA%B9%80%EB%8C%80%EC%9C%A0"
+     "t": "총학생회",
+     "u": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
     },
     {
-     "t": "생계",
-     "u": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
+     "t": "동구",
+     "u": "https://www.google.com/search?q=%EB%8F%99%EA%B5%AC"
     },
     {
-     "t": "mbc 방송연예대상",
-     "u": "https://www.google.com/search?q=mbc%20%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
+     "t": "anthony davis",
+     "u": "https://www.google.com/search?q=anthony%20davis"
     },
     {
-     "t": "프리미어리그",
-     "u": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8"
+     "t": "김대호",
+     "u": "https://www.google.com/search?q=%EA%B9%80%EB%8C%80%ED%98%B8"
     },
     {
-     "t": "헐 시티 대 리즈 유나이티드",
-     "u": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
+     "t": "김정은",
+     "u": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
     }
    ],
-   "updated_at": "2026-12-29T21:56:53.164520+00:00"
+   "updated_at": "2026-12-30T02:20:23.372094+00:00"
   }
  }
 }
