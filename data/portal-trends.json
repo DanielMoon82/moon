@@ -1,97 +1,97 @@
 {
- "updated_at": "2026-12-31T22:53:06.800026+00:00",
+ "updated_at": "2027-01-01T04:13:39.224648+00:00",
  "portals": {
   "nate": {
    "name": "네이트",
    "keywords": [
     {
-     "t": "소지섭 첫 대상 쾌거",
+     "t": "새해 첫날 현충원 참배",
+     "u": "https://search.nate.com/search/all.html?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%98%84%EC%B6%A9%EC%9B%90"
+    },
+    {
+     "t": "소지섭 SBS 연기대상 8관왕",
      "u": "https://search.nate.com/search/all.html?q=SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
     },
     {
-     "t": "2027년 새해 밝다!",
-     "u": "https://search.nate.com/search/all.html?q=2027%EB%85%84%20%EC%A0%95%EB%AF%B8%EB%85%84%20%EC%83%88%ED%95%B4"
+     "t": "장신 수비수 영입",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9E%A5%EC%8B%A0%20%EC%88%98%EB%B9%84%EC%88%98%20%EC%98%81%EC%9E%85"
     },
     {
-     "t": "신년 훈련하는 쇼트트랙 선수들",
-     "u": "https://search.nate.com/search/all.html?q=%EC%8B%A0%EB%85%84%20%ED%9B%88%EB%A0%A8%ED%95%98%EB%8A%94%20%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99"
+     "t": "이관희 유시은 올해 결혼",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9D%B4%EA%B4%80%ED%9D%AC%20%EC%9C%A0%EC%8B%9C%EC%9D%80%20%EC%98%AC%ED%95%B4"
     },
     {
-     "t": "미스터 트롯4",
-     "u": "https://search.nate.com/search/all.html?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF4"
+     "t": "제주 어선 화재 발생",
+     "u": "https://search.nate.com/search/all.html?q=%EC%A0%9C%EC%A3%BC%20%EC%96%B4%EC%84%A0%20%ED%99%94%EC%9E%AC"
     },
     {
-     "t": "오유경 식약처장, 안전과 성장 이끈다.",
-     "u": "https://search.nate.com/search/all.html?q=%EC%98%A4%EC%9C%A0%EA%B2%BD%20%EC%8B%9D%EC%95%BD%EC%B2%98%EC%9E%A5"
+     "t": "작년 수출 역대 최대",
+     "u": "https://search.nate.com/search/all.html?q=%EC%9E%91%EB%85%84%20%EC%88%98%EC%B6%9C%20%EC%97%AD%EB%8C%80"
     },
     {
-     "t": "트리플더블 정관장 삼성",
-     "u": "https://search.nate.com/search/all.html?q=%ED%8A%B8%EB%A6%AC%ED%94%8C%EB%8D%94%EB%B8%94%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EC%82%BC%EC%84%B1"
+     "t": "수원 미드필더 박태준",
+     "u": "https://search.nate.com/search/all.html?q=%EC%88%98%EC%9B%90%20%EB%AF%B8%EB%93%9C%ED%95%84%EB%8D%94%20%EB%B0%95%ED%83%9C%EC%A4%80"
     },
     {
-     "t": "캄보디아 한국인 2명 석방",
-     "u": "https://search.nate.com/search/all.html?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%2018%EC%9D%BC%20%EB%A7%8C%EC%97%90"
+     "t": "이재용 세계 95위",
+     "u": "https://search.nate.com/search/all.html?q=%EC%84%B8%EA%B3%84%20%EC%9D%B4%EC%9E%AC%EC%9A%A9%2095%EC%9C%84"
     },
     {
-     "t": "휘발유 최고가격제 해제",
-     "u": "https://search.nate.com/search/all.html?q=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%EC%A0%9C%20%ED%95%B4%EC%A0%9C"
+     "t": "비 피 돈 무대",
+     "u": "https://search.nate.com/search/all.html?q=%EB%B9%84%20%ED%94%BC%20%EB%8F%88%20%EB%AC%B4%EB%8C%80"
     },
     {
-     "t": "차예련 주상욱 언급",
-     "u": "https://search.nate.com/search/all.html?q=%EC%B0%A8%EC%98%88%EB%A0%A8%20%EC%96%B8%EA%B8%89%20%EC%A3%BC%EC%83%81%EC%9A%B1"
-    },
-    {
-     "t": "엄마가 미쳤어요",
-     "u": "https://search.nate.com/search/all.html?q=%EC%97%84%EB%A7%88%EA%B0%80%20%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94"
+     "t": "둔기에 1명 발견",
+     "u": "https://search.nate.com/search/all.html?q=%EB%91%94%EA%B8%B0%EC%97%90%201%EB%AA%85%20%EB%B0%9C%EA%B2%AC"
     }
    ],
-   "updated_at": "2026-12-31T22:53:06.800026+00:00"
+   "updated_at": "2027-01-01T04:13:39.224648+00:00"
   },
   "naver_news": {
    "name": "네이버 뉴스",
    "keywords": [
     {
-     "t": "정미년 첫 선물은 세 딸…0시 정각 나란히 힘찬 울음",
-     "u": "https://n.news.naver.com/article/421/0009375786?ntype=RANKING"
+     "t": "“제발 부끄러운 줄 아시라”…‘노무현 친척’ 충북대생, 김민석에 일갈",
+     "u": "https://n.news.naver.com/article/020/0003773977?ntype=RANKING"
     },
     {
-     "t": "동거하던 약혼남 흉기 살해한 30대 약사 신상 공개 결정",
-     "u": "https://n.news.naver.com/article/421/0009374803?ntype=RANKING"
+     "t": "김민석 새해 첫 행사에 친청계 불참…金 “탄핵으로 헌정 세울 것”",
+     "u": "https://n.news.naver.com/article/020/0003773967?ntype=RANKING"
     },
     {
-     "t": "2800만 조회수 터진 이삭 알바생 '이순채'…본사에서 준 '이것' 감동",
-     "u": "https://n.news.naver.com/article/421/0009375810?ntype=RANKING"
+     "t": "“딸 머리 쓰다듬어서”…70대 식당 주인 내동댕이친 40대 아빠",
+     "u": "https://n.news.naver.com/article/020/0003773856?ntype=RANKING"
     },
     {
-     "t": "[신년인터뷰] 오세훈 \"공공기관 옮겨 지방 살겠나…지방에 조세권 넘겨야\"",
-     "u": "https://n.news.naver.com/article/421/0009375888?ntype=RANKING"
+     "t": "뭉클한 선행에 ‘돈쭐’난 대구 치킨집…“선결제 수익도 전액 기부”",
+     "u": "https://n.news.naver.com/article/020/0003773976?ntype=RANKING"
     },
     {
-     "t": "[단독] 용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
-     "u": "https://n.news.naver.com/article/421/0009375388?ntype=RANKING"
+     "t": "트럼프 “韓, 美서 막대한 무역 흑자 챙겼지만 이제 흐름 역전”",
+     "u": "https://n.news.naver.com/article/020/0003773962?ntype=RANKING"
     },
     {
-     "t": "조국혁신 76% “李대통령 못함” 민주 81% “잘함”…여권분열 속 28.9% 최저 지지",
-     "u": "https://n.news.naver.com/article/029/0003067230?ntype=RANKING"
+     "t": "[팩트체크] 야밤에 현관 두드리며 \"경찰입니다\"…혼자 왔다면 가짜다?",
+     "u": "https://n.news.naver.com/article/001/0016530927?ntype=RANKING"
     },
     {
-     "t": "‘노무현 친척’ 충북대생, 김민석·김어준 겨냥…“부끄러운 줄 아십시오”",
-     "u": "https://n.news.naver.com/article/029/0003067227?ntype=RANKING"
+     "t": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+     "u": "https://n.news.naver.com/article/001/0016531296?ntype=RANKING"
     },
     {
-     "t": "[속보] ‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
-     "u": "https://n.news.naver.com/article/029/0003067228?ntype=RANKING"
+     "t": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
+     "u": "https://n.news.naver.com/article/001/0016531477?ntype=RANKING"
     },
     {
-     "t": "‘휘발유 최고가격제’ 새해부터 해제…업계 “등유·경유도 풀려야”",
-     "u": "https://n.news.naver.com/article/029/0003067220?ntype=RANKING"
+     "t": "\"새해 인사도 AI가 보낸다\"…인간관계까지 대행하는 AI 비서 시대",
+     "u": "https://n.news.naver.com/article/001/0016531113?ntype=RANKING"
     },
     {
-     "t": "캐리어 앉은 여성, 담배 연기 ‘뭉게뭉게’…인천공항 터미널서 목격담",
-     "u": "https://n.news.naver.com/article/029/0003067217?ntype=RANKING"
+     "t": "한파·눈발 뚫고 맞은 새해 첫날…전국 해맞이 명소 '북적'",
+     "u": "https://n.news.naver.com/article/001/0016531343?ntype=RANKING"
     }
    ],
-   "updated_at": "2026-12-31T22:53:06.800026+00:00"
+   "updated_at": "2027-01-01T04:13:39.224648+00:00"
   },
   "zum": {
    "name": "줌",
@@ -161,47 +161,47 @@
    "name": "구글",
    "keywords": [
     {
-     "t": "골프",
-     "u": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+     "t": "노소영",
+     "u": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
     },
     {
-     "t": "한강 벨트",
-     "u": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+     "t": "무역",
+     "u": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD"
     },
     {
-     "t": "사직야구장",
-     "u": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
+     "t": "스테픈 커리",
+     "u": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
     },
     {
-     "t": "추경호",
-     "u": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
+     "t": "한혜진",
+     "u": "https://www.google.com/search?q=%ED%95%9C%ED%98%9C%EC%A7%84"
     },
     {
-     "t": "원자력 잠수함",
-     "u": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+     "t": "경북대학교 대구캠퍼스",
+     "u": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%20%EB%8C%80%EA%B5%AC%EC%BA%A0%ED%8D%BC%EC%8A%A4"
     },
     {
-     "t": "국가유공자",
-     "u": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+     "t": "lpga",
+     "u": "https://www.google.com/search?q=lpga"
     },
     {
-     "t": "장은실",
-     "u": "https://www.google.com/search?q=%EC%9E%A5%EC%9D%80%EC%8B%A4"
+     "t": "배현진",
+     "u": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
     },
     {
-     "t": "넥슨",
-     "u": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
+     "t": "폭설",
+     "u": "https://www.google.com/search?q=%ED%8F%AD%EC%84%A4"
     },
     {
-     "t": "new year&apos;s day",
-     "u": "https://www.google.com/search?q=new%20year%26apos%3Bs%20day"
+     "t": "발전",
+     "u": "https://www.google.com/search?q=%EB%B0%9C%EC%A0%84"
     },
     {
-     "t": "새해 첫날",
-     "u": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
+     "t": "장윤기",
+     "u": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
     }
    ],
-   "updated_at": "2026-12-31T22:53:06.800026+00:00"
+   "updated_at": "2027-01-01T04:13:39.224648+00:00"
   }
  }
 }
