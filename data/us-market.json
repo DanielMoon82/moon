@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-31",
-  "updated_at": "2027-01-01T02:20:35.853914+00:00",
+  "updated_at": "2027-01-02T02:21:12.076172+00:00",
   "indices": [
     {
       "name": "S&P 500",
@@ -41,122 +41,122 @@
       "ticker": "XLK",
       "name": "기술",
       "symbol": "xlk.us",
-      "as_of_date": "2026-12-30",
-      "close": 165.25,
-      "change": -1.05,
-      "change_pct": -0.63,
-      "change_pct_5d": 0.31,
-      "change_pct_20d": -0.18
+      "as_of_date": "2026-12-31",
+      "close": 162.99,
+      "change": -2.26,
+      "change_pct": -1.37,
+      "change_pct_5d": -2.29,
+      "change_pct_20d": -0.66
     },
     {
       "ticker": "XLC",
       "name": "커뮤니케이션",
       "symbol": "xlc.us",
-      "as_of_date": "2026-12-30",
-      "close": 114.5,
-      "change": -1.52,
-      "change_pct": -1.31,
-      "change_pct_5d": -1.49,
-      "change_pct_20d": 3.26
+      "as_of_date": "2026-12-31",
+      "close": 113.92,
+      "change": -0.58,
+      "change_pct": -0.51,
+      "change_pct_5d": -2.32,
+      "change_pct_20d": 3.03
     },
     {
       "ticker": "XLY",
       "name": "경기소비재",
       "symbol": "xly.us",
-      "as_of_date": "2026-12-30",
-      "close": 117.68,
-      "change": -0.74,
-      "change_pct": -0.62,
-      "change_pct_5d": -0.34,
-      "change_pct_20d": -3.07
+      "as_of_date": "2026-12-31",
+      "close": 116.83,
+      "change": -0.85,
+      "change_pct": -0.72,
+      "change_pct_5d": -1.32,
+      "change_pct_20d": -3.73
     },
     {
       "ticker": "XLP",
       "name": "필수소비재",
       "symbol": "xlp.us",
-      "as_of_date": "2026-12-30",
-      "close": 88.1,
-      "change": -1.14,
-      "change_pct": -1.28,
-      "change_pct_5d": 0.16,
-      "change_pct_20d": -2.67
+      "as_of_date": "2026-12-31",
+      "close": 87.88,
+      "change": -0.22,
+      "change_pct": -0.25,
+      "change_pct_5d": -0.55,
+      "change_pct_20d": -4.13
     },
     {
       "ticker": "XLE",
       "name": "에너지",
       "symbol": "xle.us",
-      "as_of_date": "2026-12-30",
-      "close": 62.67,
-      "change": -0.44,
-      "change_pct": -0.7,
-      "change_pct_5d": 1.99,
-      "change_pct_20d": -0.67
+      "as_of_date": "2026-12-31",
+      "close": 62.74,
+      "change": 0.07,
+      "change_pct": 0.11,
+      "change_pct_5d": 1.95,
+      "change_pct_20d": -1.41
     },
     {
       "ticker": "XLF",
       "name": "금융",
       "symbol": "xlf.us",
-      "as_of_date": "2026-12-30",
-      "close": 55.43,
-      "change": -0.54,
+      "as_of_date": "2026-12-31",
+      "close": 54.9,
+      "change": -0.53,
       "change_pct": -0.96,
-      "change_pct_5d": 0.33,
-      "change_pct_20d": -2.48
+      "change_pct_5d": -1.12,
+      "change_pct_20d": -4.04
     },
     {
       "ticker": "XLV",
       "name": "헬스케어",
       "symbol": "xlv.us",
-      "as_of_date": "2026-12-30",
-      "close": 180.7,
-      "change": -1.01,
-      "change_pct": -0.56,
-      "change_pct_5d": 1.21,
-      "change_pct_20d": -0.05
+      "as_of_date": "2026-12-31",
+      "close": 179.66,
+      "change": -1.04,
+      "change_pct": -0.58,
+      "change_pct_5d": -0.06,
+      "change_pct_20d": -2.27
     },
     {
       "ticker": "XLI",
       "name": "산업재",
       "symbol": "xli.us",
-      "as_of_date": "2026-12-30",
-      "close": 167.89,
-      "change": -1.24,
-      "change_pct": -0.73,
-      "change_pct_5d": 0.87,
-      "change_pct_20d": -1.25
+      "as_of_date": "2026-12-31",
+      "close": 165.39,
+      "change": -2.5,
+      "change_pct": -1.49,
+      "change_pct_5d": -1.89,
+      "change_pct_20d": -3.21
     },
     {
       "ticker": "XLB",
       "name": "소재",
       "symbol": "xlb.us",
-      "as_of_date": "2026-12-30",
-      "close": 49.13,
-      "change": -0.85,
-      "change_pct": -1.7,
-      "change_pct_5d": 0.49,
-      "change_pct_20d": -4.97
+      "as_of_date": "2026-12-31",
+      "close": 48.92,
+      "change": -0.21,
+      "change_pct": -0.43,
+      "change_pct_5d": -0.79,
+      "change_pct_20d": -5.12
     },
     {
       "ticker": "XLU",
       "name": "유틸리티",
       "symbol": "xlu.us",
-      "as_of_date": "2026-12-30",
-      "close": 43.0,
-      "change": -0.59,
-      "change_pct": -1.35,
-      "change_pct_5d": -0.21,
-      "change_pct_20d": -2.03
+      "as_of_date": "2026-12-31",
+      "close": 42.62,
+      "change": -0.38,
+      "change_pct": -0.88,
+      "change_pct_5d": -1.68,
+      "change_pct_20d": -4.22
     },
     {
       "ticker": "XLRE",
       "name": "부동산",
       "symbol": "xlre.us",
-      "as_of_date": "2026-12-30",
-      "close": 44.29,
-      "change": -0.58,
-      "change_pct": -1.29,
-      "change_pct_5d": 0.11,
-      "change_pct_20d": 1.68
+      "as_of_date": "2026-12-31",
+      "close": 43.7,
+      "change": -0.59,
+      "change_pct": -1.33,
+      "change_pct_5d": -2.11,
+      "change_pct_20d": -0.21
     }
   ]
 }
